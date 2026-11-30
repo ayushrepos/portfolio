@@ -295,21 +295,24 @@
       description:
         "A college event and attendance portal built with a Spring Boot backend, a React JS frontend and a SQL database — event listings, registrations and attendance in one place.",
       tags: ["Spring Boot", "React JS", "SQL"],
-      href: "https://github.com/ayushrepos"
+      href: "https://chatrepos.netlify.app/",
+      linkLabel: "Visit live site"
     },
     invoicehive: {
       title: "InvoiceHive",
       description:
         "An invoicing dashboard for small businesses with REST APIs, role-based access and SQL storage. Built for quick billing and clean, predictable reports.",
       tags: ["Java", "REST APIs", "SQL"],
-      href: "https://github.com/ayushrepos"
+      href: "https://github.com/ayushrepos",
+      linkLabel: "View GitHub profile"
     },
     taskroost: {
       title: "TaskRoost",
       description:
         "A team task manager with a React JS front end and a Node.js API — shared boards, simple permissions and a lightweight SQL data layer.",
       tags: ["React JS", "Node.js", "SQL"],
-      href: "https://github.com/ayushrepos"
+      href: "https://github.com/ayushrepos",
+      linkLabel: "View GitHub profile"
     }
   };
 
@@ -318,6 +321,7 @@
   var projectDescription = document.getElementById("project-dialog-description");
   var projectTags = document.getElementById("project-dialog-tags");
   var projectLink = document.getElementById("project-dialog-link");
+  var projectLinkLabel = document.getElementById("project-dialog-link-label");
   var projectTriggers = Array.prototype.slice.call(document.querySelectorAll("[data-project]"));
 
   function openProject(project, trigger) {
@@ -334,6 +338,9 @@
       projectTags.appendChild(tag);
     });
     projectLink.href = project.href;
+    if (projectLinkLabel) {
+      projectLinkLabel.textContent = project.linkLabel || "View GitHub profile";
+    }
 
     if (typeof projectDialog.showModal === "function") {
       projectDialog.showModal();
