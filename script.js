@@ -290,11 +290,11 @@
 
   /* Project dialog */
   var projects = {
-    campusconnect: {
-      title: "CampusConnect",
+    chatrepos: {
+      title: "ChatRepos",
       description:
-        "A college event and attendance portal built with a Spring Boot backend, a React JS frontend and a SQL database — event listings, registrations and attendance in one place.",
-      tags: ["Spring Boot", "React JS", "SQL"],
+        "An anonymous chat app that pairs strangers one-to-one and hosts code-based group rooms for up to ten people. Built with React and Vite, running on Cloudflare Pages Functions with a Turso (libSQL) database — no accounts, and messages are cleaned up when a chat closes.",
+      tags: ["React JS", "Cloudflare", "Turso"],
       href: "https://chatrepos.netlify.app/",
       linkLabel: "Visit live site"
     },
