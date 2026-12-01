@@ -294,7 +294,7 @@
       title: "ChatRepos",
       description:
         "An anonymous chat app that pairs strangers one-to-one and hosts code-based group rooms for up to ten people. Built with React and Vite, running on Cloudflare Pages Functions with a Turso (libSQL) database — no accounts, and messages are cleaned up when a chat closes.",
-      tags: ["React JS", "Cloudflare", "Turso"],
+      tags: ["React JS", "Node.js", "Cloudflare", "Turso"],
       href: "https://chatrepos.pages.dev/",
       linkLabel: "Visit live site",
       images: [
@@ -433,6 +433,7 @@
     } else {
       projectDialog.setAttribute("open", "");
     }
+    projectDialog.scrollTop = 0;
     document.body.classList.add("dialog-open");
   }
 

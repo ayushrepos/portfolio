@@ -1825,9 +1825,38 @@ p {
   padding: 0;
   border: 0;
   border-radius: var(--panel-radius);
-  background: transparent;
+  background: var(--surface-high);
   color: var(--on-surface);
   overflow: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: color-mix(in srgb, var(--outline) 65%, transparent) transparent;
+}
+
+.project-dialog::-webkit-scrollbar {
+  width: 12px;
+  height: 12px;
+}
+
+.project-dialog::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.project-dialog::-webkit-scrollbar-thumb {
+  border: 2px solid transparent;
+  border-radius: 999px;
+  background-color: var(--outline-variant);
+  background-color: color-mix(in srgb, var(--outline) 65%, transparent);
+  background-clip: padding-box;
+}
+
+.project-dialog::-webkit-scrollbar-thumb:hover {
+  background-color: var(--brand-red);
+  background-clip: padding-box;
+}
+
+.project-dialog::-webkit-scrollbar-corner {
+  background: transparent;
 }
 
 .project-dialog::backdrop {
@@ -1854,7 +1883,6 @@ p {
 .dialog-inner {
   padding: 24px;
   border-radius: var(--panel-radius);
-  background: var(--surface-high);
 }
 
 .dialog-icon {
@@ -2026,6 +2054,10 @@ p {
 
   .gallery-next {
     right: 8px;
+  }
+
+  .project-dialog .tag {
+    padding-inline: 9px;
   }
 }
 
