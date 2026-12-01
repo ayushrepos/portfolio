@@ -388,7 +388,7 @@
       img.alt = image.alt || project.title + " screenshot " + (index + 1);
       img.width = 1200;
       img.height = 750;
-      img.loading = index === 0 ? "eager" : "lazy";
+      img.loading = "eager";
       img.decoding = "async";
       img.draggable = false;
       slide.appendChild(img);
