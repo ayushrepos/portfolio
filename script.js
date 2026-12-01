@@ -296,7 +296,21 @@
         "An anonymous chat app that pairs strangers one-to-one and hosts code-based group rooms for up to ten people. Built with React and Vite, running on Cloudflare Pages Functions with a Turso (libSQL) database — no accounts, and messages are cleaned up when a chat closes.",
       tags: ["React JS", "Cloudflare", "Turso"],
       href: "https://chatrepos.pages.dev/",
-      linkLabel: "Visit live site"
+      linkLabel: "Visit live site",
+      images: [
+        {
+          src: "assets/chatrepos/home.webp",
+          alt: "ChatRepos home screen with options to start a random one-to-one chat, create a group room or join with a room code."
+        },
+        {
+          src: "assets/chatrepos/group-room.webp",
+          alt: "A ChatRepos group room showing the room name, its shareable code and member count."
+        },
+        {
+          src: "assets/chatrepos/matching.webp",
+          alt: "ChatRepos matching screen while it looks for someone to pair you with."
+        }
+      ]
     },
     invoicehive: {
       title: "InvoiceHive",
@@ -322,7 +336,78 @@
   var projectTags = document.getElementById("project-dialog-tags");
   var projectLink = document.getElementById("project-dialog-link");
   var projectLinkLabel = document.getElementById("project-dialog-link-label");
+  var projectGallery = document.getElementById("project-dialog-gallery");
+  var projectViewport = document.getElementById("project-dialog-viewport");
+  var projectTrack = document.getElementById("project-dialog-track");
+  var projectDots = document.getElementById("project-dialog-dots");
+  var galleryPrev = document.getElementById("project-gallery-prev");
+  var galleryNext = document.getElementById("project-gallery-next");
   var projectTriggers = Array.prototype.slice.call(document.querySelectorAll("[data-project]"));
+
+  var galleryIndex = 0;
+  var galleryCount = 0;
+
+  function goToSlide(index) {
+    if (!galleryCount || !projectTrack) return;
+    galleryIndex = (index + galleryCount) % galleryCount;
+    projectTrack.style.transform = "translateX(" + -(galleryIndex * 100) + "%)";
+    Array.prototype.forEach.call(projectDots.children, function (dot, dotIndex) {
+      var active = dotIndex === galleryIndex;
+      dot.classList.toggle("is-active", active);
+      if (active) dot.setAttribute("aria-current", "true");
+      else dot.removeAttribute("aria-current");
+    });
+    if (projectViewport) {
+      projectViewport.setAttribute("aria-label", "Screenshot " + (galleryIndex + 1) + " of " + galleryCount);
+    }
+  }
+
+  function renderGallery(project) {
+    if (!projectGallery || !projectTrack || !projectDots) return;
+    var images = project.images || [];
+    projectTrack.innerHTML = "";
+    projectDots.innerHTML = "";
+    galleryCount = images.length;
+    galleryIndex = 0;
+    projectTrack.style.transform = "";
+
+    if (!images.length) {
+      projectGallery.hidden = true;
+      return;
+    }
+
+    projectGallery.hidden = false;
+    images.forEach(function (image, index) {
+      var slide = document.createElement("figure");
+      slide.className = "gallery-slide";
+      slide.setAttribute("role", "group");
+      slide.setAttribute("aria-roledescription", "slide");
+      slide.setAttribute("aria-label", index + 1 + " of " + images.length);
+      var img = document.createElement("img");
+      img.src = image.src;
+      img.alt = image.alt || project.title + " screenshot " + (index + 1);
+      img.width = 1200;
+      img.height = 750;
+      img.loading = index === 0 ? "eager" : "lazy";
+      img.decoding = "async";
+      img.draggable = false;
+      slide.appendChild(img);
+      projectTrack.appendChild(slide);
+
+      var dot = document.createElement("button");
+      dot.type = "button";
+      dot.className = "gallery-dot";
+      dot.setAttribute("aria-label", "Show screenshot " + (index + 1));
+      dot.addEventListener("click", function () {
+        goToSlide(index);
+      });
+      projectDots.appendChild(dot);
+    });
+
+    projectGallery.setAttribute("aria-roledescription", "carousel");
+    projectGallery.setAttribute("aria-label", project.title + " screenshots");
+    goToSlide(0);
+  }
 
   function openProject(project, trigger) {
     if (!projectDialog || !projectTitle || !projectDescription || !projectTags || !projectLink) return;
@@ -341,6 +426,7 @@
     if (projectLinkLabel) {
       projectLinkLabel.textContent = project.linkLabel || "View GitHub profile";
     }
+    renderGallery(project);
 
     if (typeof projectDialog.showModal === "function") {
       projectDialog.showModal();
@@ -363,6 +449,50 @@
       if (project) openProject(project, trigger);
     });
   });
+
+  if (galleryPrev) {
+    galleryPrev.addEventListener("click", function () {
+      goToSlide(galleryIndex - 1);
+    });
+  }
+
+  if (galleryNext) {
+    galleryNext.addEventListener("click", function () {
+      goToSlide(galleryIndex + 1);
+    });
+  }
+
+  if (projectViewport) {
+    projectViewport.addEventListener("keydown", function (event) {
+      if (event.key === "ArrowLeft") {
+        event.preventDefault();
+        goToSlide(galleryIndex - 1);
+      } else if (event.key === "ArrowRight") {
+        event.preventDefault();
+        goToSlide(galleryIndex + 1);
+      }
+    });
+
+    var swipeStartX = null;
+    var swipeStartY = null;
+    projectViewport.addEventListener("pointerdown", function (event) {
+      swipeStartX = event.clientX;
+      swipeStartY = event.clientY;
+    });
+    projectViewport.addEventListener("pointerup", function (event) {
+      if (swipeStartX === null || swipeStartY === null) return;
+      var dx = event.clientX - swipeStartX;
+      var dy = event.clientY - swipeStartY;
+      swipeStartX = null;
+      swipeStartY = null;
+      if (Math.abs(dx) < 40 || Math.abs(dx) < Math.abs(dy)) return;
+      goToSlide(galleryIndex + (dx < 0 ? 1 : -1));
+    });
+    projectViewport.addEventListener("pointercancel", function () {
+      swipeStartX = null;
+      swipeStartY = null;
+    });
+  }
 
   if (projectDialog) {
     projectDialog.addEventListener("click", function (event) {

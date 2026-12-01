@@ -990,6 +990,36 @@
         <span class="icon-bubble tone-red dialog-icon"><svg class="icon" aria-hidden="true"><use href="#i-code-blocks" /></svg></span>
         <h2 id="project-dialog-title">Project</h2>
         <p class="dialog-description" id="project-dialog-description"></p>
+        <div class="dialog-gallery" id="project-dialog-gallery" hidden>
+          <div class="gallery-stage">
+            <div
+              class="gallery-viewport"
+              id="project-dialog-viewport"
+              tabindex="0"
+              role="group"
+              aria-label="Project screenshots"
+            >
+              <div class="gallery-track" id="project-dialog-track"></div>
+            </div>
+            <button
+              class="gallery-arrow gallery-prev"
+              id="project-gallery-prev"
+              type="button"
+              aria-label="Previous screenshot"
+            >
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-right" /></svg>
+            </button>
+            <button
+              class="gallery-arrow gallery-next"
+              id="project-gallery-next"
+              type="button"
+              aria-label="Next screenshot"
+            >
+              <svg class="icon" aria-hidden="true"><use href="#i-arrow-right" /></svg>
+            </button>
+          </div>
+          <div class="gallery-dots" id="project-dialog-dots" role="group" aria-label="Choose a screenshot"></div>
+        </div>
         <div class="tag-row" id="project-dialog-tags"></div>
         <div class="dialog-actions">
           <button class="btn btn-ghost" type="button" data-close-dialog>Close</button>

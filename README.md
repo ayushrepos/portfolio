@@ -34,7 +34,7 @@ The design uses a warm red-and-yellow palette with a crowned pixel-art chicken a
 - **Responsive single-page layout** from 320px phones to wide desktops.
 - **System-aware themes** — light/dark matches the device on load and updates live; the sun/moon toggle offers a manual override.
 - **Resume download** from the hero card (`assets/Ayush-Patil-Resume.pdf`).
-- **Selected work** with accessible project dialogs and technology tags.
+- **Selected work** with accessible project dialogs, screenshot carousels and technology tags.
 - **Searchable stack** across frontend, backend and databases.
 - **Accessible FAQ accordion** with proper `aria-expanded` state and keyboard support.
 - **Discord username copy** with a toast confirmation.
@@ -61,7 +61,7 @@ The design uses a warm red-and-yellow palette with a crowned pixel-art chicken a
 .
 ├── index.html                  # Page markup, metadata and JSON-LD
 ├── styles.css                  # Theme system and responsive layout
-├── script.js                   # Theme, menu, dialog, FAQ, search, toast, form
+├── script.js                   # Theme, menu, dialog, gallery, FAQ, search, toast, form
 ├── 404.html                    # Branded not-found page (served with a real 404)
 ├── _headers                    # Cloudflare Pages cache and security headers
 ├── robots.txt                  # Crawler rules and sitemap reference
@@ -78,6 +78,10 @@ The design uses a warm red-and-yellow palette with a crowned pixel-art chicken a
 │   ├── favicon.png             # Browser icon
 │   ├── apple-touch-icon.png    # iOS home-screen icon
 │   ├── og.png                  # Social share card
+│   ├── chatrepos/              # ChatRepos screenshots for the project carousel
+│   │   ├── home.webp
+│   │   ├── group-room.webp
+│   │   └── matching.webp
 │   └── Ayush-Patil-Resume.pdf  # Downloadable resume
 └── fonts/
     ├── roboto-flex-latin.woff2
