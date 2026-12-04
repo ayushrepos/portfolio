@@ -23,7 +23,7 @@
 
 ## Overview
 
-This is the personal portfolio of **Ayush Patil**, a Full Stack Java Developer and Computer Engineer based in Mumbai, India. It presents selected work, services, a searchable technology stack, an FAQ, a downloadable resume and a contact form hand-off — all in a single, dependency-free static site.
+This is the personal portfolio of **Ayush Patil**, a Full Stack Java Developer and Computer Engineer based in Mumbai, India. It presents selected work, services, a searchable technology stack, an FAQ, a downloadable resume and a contact form hand-off - all in a small, dependency-free static site.
 
 The design uses a warm red-and-yellow palette with a crowned pixel-art chicken as the brand mark. Both light and dark themes follow the visitor's device preference, and every interaction is built with progressive enhancement in mind.
 
@@ -31,7 +31,7 @@ The design uses a warm red-and-yellow palette with a crowned pixel-art chicken a
 
 ## Highlights
 
-- **Responsive single-page layout** from 320px phones to wide desktops.
+- **Responsive layout** from 320px phones to wide desktops.
 - **System-aware themes** — light/dark matches the device on load and updates live; the sun/moon toggle offers a manual override.
 - **Resume download** from the hero card (`assets/Ayush-Patil-Resume.pdf`).
 - **Selected work** with accessible project dialogs, screenshot carousels and technology tags.
