@@ -297,6 +297,7 @@
       tags: ["React JS", "Node.js", "Cloudflare", "Turso"],
       href: "https://chatrepos.pages.dev/",
       linkLabel: "Visit live site",
+      caseStudy: "/chatrepos/",
       images: [
         {
           src: "assets/chatrepos/home.webp",
@@ -336,6 +337,7 @@
   var projectTags = document.getElementById("project-dialog-tags");
   var projectLink = document.getElementById("project-dialog-link");
   var projectLinkLabel = document.getElementById("project-dialog-link-label");
+  var projectCaseLink = document.getElementById("project-dialog-case");
   var projectGallery = document.getElementById("project-dialog-gallery");
   var projectViewport = document.getElementById("project-dialog-viewport");
   var projectTrack = document.getElementById("project-dialog-track");
@@ -425,6 +427,14 @@
     projectLink.href = project.href;
     if (projectLinkLabel) {
       projectLinkLabel.textContent = project.linkLabel || "View GitHub profile";
+    }
+    if (projectCaseLink) {
+      if (project.caseStudy) {
+        projectCaseLink.href = project.caseStudy;
+        projectCaseLink.hidden = false;
+      } else {
+        projectCaseLink.hidden = true;
+      }
     }
     renderGallery(project);
 

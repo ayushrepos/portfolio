@@ -60,12 +60,17 @@ The design uses a warm red-and-yellow palette with a crowned pixel-art chicken a
 ```text
 .
 ├── index.html                  # Page markup, metadata and JSON-LD
+├── chatrepos/
+│   └── index.html              # ChatRepos case study page
 ├── styles.css                  # Theme system and responsive layout
+├── case-study.css              # Case study page layout
 ├── script.js                   # Theme, menu, dialog, gallery, FAQ, search, toast, form
 ├── 404.html                    # Branded not-found page (served with a real 404)
 ├── _headers                    # Cloudflare Pages cache and security headers
 ├── robots.txt                  # Crawler rules and sitemap reference
-├── sitemap.xml                 # Single-page sitemap
+├── sitemap.xml                 # Sitemap for the home and case study pages
+├── llms.txt                    # Concise site summary for AI answer engines
+├── 7c1e9a4b2d6f8e0a3c5b7d9f1e2a4c6b.txt # IndexNow key file
 ├── googleb57ade3d80d6a628.html # Google Search Console verification file
 ├── .well-known/
 │   └── discord                 # Discord domain verification file
@@ -115,10 +120,14 @@ The site is intentionally lightweight:
 ## SEO
 
 - Canonical URL and absolute Open Graph/Twitter image URLs for `https://ayushrepos.pages.dev/`.
-- Descriptive title, meta description, keywords and geo tags.
-- JSON-LD `@graph` covering `Person`, `WebSite`, `ProfilePage` and `FAQPage`.
+- Descriptive title, meta description, keywords and geo tags that cover name and handle variants (`Ayush Patil`, `ayushrepos`, `Ayush Repos`, `Ayush web developer`).
+- JSON-LD `@graph` covering `Person`, `WebSite`, `ProfilePage`, `FAQPage` and `ItemList` for projects, with `alternateName`, `sameAs`, `contactPoint`, education and occupation data.
+- `rel="me"` links to GitHub, LinkedIn, X and Instagram for entity verification.
 - `robots.txt` with sitemap reference.
 - `sitemap.xml` ready for search-engine submission.
+- `llms.txt` with a concise, link-rich summary for AI search and answer engines.
+- A dedicated ChatRepos case study page with its own title, description, breadcrumbs and `SoftwareApplication` schema.
+- IndexNow key file for faster Bing/Yandex indexing.
 - Google Search Console verification file served with an exact-path `200` response, bypassing Cloudflare Pages' automatic `.html` → extensionless `308` redirect.
 - Discord domain verification file served at `/.well-known/discord` with the exact `dh=` body.
 - Pinterest domain verification via the `p:domain_verify` meta tag.
@@ -130,11 +139,11 @@ The site is intentionally lightweight:
 
 - **Email:** [ayushrepos@outlook.com](mailto:ayushrepos@outlook.com)
 - **GitHub:** [github.com/ayushrepos](https://github.com/ayushrepos)
-- **LinkedIn:** [linkedin.com/in/ayushrepos](https://linkedin.com/in/ayushrepos)
+- **LinkedIn:** [linkedin.com/in/ayushrepos](https://www.linkedin.com/in/ayushrepos)
 - **X:** [x.com/ayushrepos](https://x.com/ayushrepos)
-- **Instagram:** [instagram.com/ayushrepos](https://instagram.com/ayushrepos)
-- **YouTube:** [youtube.com/@ayushrepos](https://youtube.com/@ayushrepos)
-- **Pinterest:** [pinterest.com/ayushrepos](https://pinterest.com/ayushrepos)
+- **Instagram:** [instagram.com/ayushrepos](https://www.instagram.com/ayushrepos/)
+- **YouTube:** [youtube.com/@ayushrepos](https://www.youtube.com/@ayushrepos)
+- **Pinterest:** [pinterest.com/ayushrepos](https://www.pinterest.com/ayushrepos/)
 - **Discord:** `ayushrepos`
 
 ## Topics & Tags

@@ -1,0 +1,31 @@
+# Ayush Patil (ayushrepos)
+
+> Ayush Patil — also known as ayushrepos — is a Full Stack Java Developer and Computer Engineer based in Mumbai, India. He builds web applications with React JS, Java, Spring Boot, Node.js, REST APIs and SQL, and is open to freelance and full-time work.
+
+## Primary pages
+
+- [Ayush Patil — Full Stack Java Developer](https://ayushrepos.pages.dev/): Portfolio, selected work, services, stack, FAQ and contact.
+- [Ayush-Patil-Resume.pdf](https://ayushrepos.pages.dev/assets/Ayush-Patil-Resume.pdf): One-page resume.
+
+## Projects
+
+- [ChatRepos](https://chatrepos.pages.dev/): Anonymous chat with random one-to-one pairing and code-based group rooms. Built with React, Cloudflare Pages Functions and Turso.
+- [ChatRepos case study](https://ayushrepos.pages.dev/chatrepos/): How ChatRepos was designed and built.
+- [ChatRepos source](https://github.com/ayushrepos/chatrepos): GitHub repository.
+- [Portfolio source](https://github.com/ayushrepos/portfolio): GitHub repository for this site.
+
+## Profiles
+
+- [GitHub](https://github.com/ayushrepos)
+- [LinkedIn](https://www.linkedin.com/in/ayushrepos)
+- [Instagram](https://www.instagram.com/ayushrepos/)
+- [X](https://x.com/ayushrepos)
+- [YouTube](https://www.youtube.com/@ayushrepos)
+- [Pinterest](https://www.pinterest.com/ayushrepos/)
+- Discord: ayushrepos
+
+## Contact
+
+- Email: ayushrepos@outlook.com
+- Location: Mumbai, Maharashtra, India (IST, UTC+5:30)
+- Availability: freelance projects, full-time roles and collaborations, remote or on-site.

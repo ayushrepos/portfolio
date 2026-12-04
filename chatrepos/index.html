@@ -1,0 +1,482 @@
+<!doctype html>
+<html lang="en-IN">
+  <head>
+    <meta charset="UTF-8" />
+    <script>
+      (function () {
+        try {
+          var dark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+          document.documentElement.dataset.theme = dark ? "dark" : "light";
+        } catch (error) {
+          document.documentElement.dataset.theme = "light";
+        }
+        document.documentElement.classList.add("js");
+      })();
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <link rel="canonical" href="https://ayushrepos.pages.dev/chatrepos/" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png" />
+    <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png" />
+    <link
+      rel="preload"
+      href="/fonts/roboto-flex-latin.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <link rel="preload" href="/assets/mark.webp" as="image" type="image/webp" fetchpriority="high" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#f4efe6" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#1e1512" media="(prefers-color-scheme: dark)" />
+    <meta
+      name="description"
+      content="ChatRepos is an anonymous chat app by Ayush Patil (ayushrepos) with random one-to-one matching and code-based group rooms, built with React, Cloudflare and Turso."
+    />
+    <meta
+      name="keywords"
+      content="ChatRepos, anonymous chat app, random chat, group chat rooms, React chat app, Cloudflare Pages Functions, Turso, Ayush Patil, ayushrepos"
+    />
+    <meta name="author" content="Ayush Patil" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1" />
+    <link rel="me" href="https://github.com/ayushrepos" />
+    <link rel="me" href="https://www.linkedin.com/in/ayushrepos" />
+    <link rel="me" href="https://x.com/ayushrepos" />
+    <link rel="me" href="https://www.instagram.com/ayushrepos/" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Ayush Patil — Portfolio" />
+    <meta property="og:locale" content="en_IN" />
+    <meta property="og:url" content="https://ayushrepos.pages.dev/chatrepos/" />
+    <meta property="og:title" content="ChatRepos — Anonymous Chat App by Ayush Patil" />
+    <meta
+      property="og:description"
+      content="A full-stack anonymous chat app with random one-to-one matching and code-based group rooms. Built by Ayush Patil with React, Cloudflare and Turso."
+    />
+    <meta property="og:image" content="https://ayushrepos.pages.dev/assets/og.png" />
+    <meta property="og:image:secure_url" content="https://ayushrepos.pages.dev/assets/og.png" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Ayush Patil — Full Stack Java Developer" />
+    <meta property="article:section" content="Projects" />
+    <meta property="article:tag" content="React JS" />
+    <meta property="article:tag" content="Cloudflare" />
+    <meta property="article:tag" content="Turso" />
+    <meta property="article:modified_time" content="2026-12-04" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@ayushrepos" />
+    <meta name="twitter:creator" content="@ayushrepos" />
+    <meta name="twitter:title" content="ChatRepos — Anonymous Chat App by Ayush Patil" />
+    <meta
+      name="twitter:description"
+      content="Anonymous chat with random one-to-one matching and code-based group rooms. Built by Ayush Patil with React, Cloudflare and Turso."
+    />
+    <meta name="twitter:image" content="https://ayushrepos.pages.dev/assets/og.png" />
+    <meta name="twitter:image:alt" content="ChatRepos by Ayush Patil" />
+    <title>ChatRepos — Anonymous Chat App by Ayush Patil (ayushrepos)</title>
+    <link rel="stylesheet" href="/styles.css" />
+    <link rel="stylesheet" href="/case-study.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://ayushrepos.pages.dev/#person",
+            "name": "Ayush Patil",
+            "alternateName": "ayushrepos",
+            "url": "https://ayushrepos.pages.dev/",
+            "jobTitle": "Full Stack Java Developer"
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://ayushrepos.pages.dev/#website",
+            "url": "https://ayushrepos.pages.dev/",
+            "name": "Ayush Patil — Portfolio",
+            "publisher": { "@id": "https://ayushrepos.pages.dev/#person" }
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://ayushrepos.pages.dev/chatrepos/#webpage",
+            "url": "https://ayushrepos.pages.dev/chatrepos/",
+            "name": "ChatRepos — Anonymous Chat App by Ayush Patil",
+            "description": "A full-stack anonymous chat app with random one-to-one matching and code-based group rooms, built by Ayush Patil with React, Cloudflare and Turso.",
+            "isPartOf": { "@id": "https://ayushrepos.pages.dev/#website" },
+            "about": { "@id": "https://ayushrepos.pages.dev/chatrepos/#app" },
+            "mainEntity": { "@id": "https://ayushrepos.pages.dev/chatrepos/#app" },
+            "breadcrumb": { "@id": "https://ayushrepos.pages.dev/chatrepos/#breadcrumb" },
+            "inLanguage": "en-IN",
+            "dateModified": "2026-12-04"
+          },
+          {
+            "@type": "SoftwareApplication",
+            "@id": "https://ayushrepos.pages.dev/chatrepos/#app",
+            "name": "ChatRepos",
+            "url": "https://chatrepos.pages.dev/",
+            "description": "Anonymous chat with random one-to-one matching and code-based group rooms, built with React, Cloudflare Pages Functions and Turso.",
+            "applicationCategory": "WebApplication",
+            "operatingSystem": "Any",
+            "author": { "@id": "https://ayushrepos.pages.dev/#person" },
+            "codeRepository": "https://github.com/ayushrepos/chatrepos",
+            "programmingLanguage": ["JavaScript", "React", "Node.js"]
+          },
+          {
+            "@type": "BreadcrumbList",
+            "@id": "https://ayushrepos.pages.dev/chatrepos/#breadcrumb",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://ayushrepos.pages.dev/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Projects",
+                "item": "https://ayushrepos.pages.dev/#work"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "ChatRepos",
+                "item": "https://ayushrepos.pages.dev/chatrepos/"
+              }
+            ]
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <div class="site-shell">
+      <header class="site-header" id="site-header">
+        <div class="wrap">
+          <div class="header-bar">
+            <a class="brand" href="/" aria-label="Ayush Patil — back to home">
+              <span class="brand-mark" aria-hidden="true">
+                <picture>
+                  <source srcset="/assets/mark.webp" type="image/webp" />
+                  <img src="/assets/mark.png" alt="" width="96" height="96" decoding="async" />
+                </picture>
+              </span>
+              <span class="brand-name">Ayush Patil</span>
+            </a>
+
+            <nav class="primary-nav" aria-label="Primary">
+              <a href="/#work">Work</a>
+              <a href="/#about">About</a>
+              <a href="/#services">Services</a>
+              <a href="/#stack">Stack</a>
+              <a href="/#faq">FAQ</a>
+              <a href="/#contact">Contact</a>
+            </nav>
+
+            <div class="theme-switch" role="group" aria-label="Theme">
+              <button type="button" data-theme="light" aria-label="Light mode" aria-pressed="true">
+                <svg class="icon" aria-hidden="true"><use href="#i-sun" /></svg>
+              </button>
+              <button type="button" data-theme="dark" aria-label="Dark mode" aria-pressed="false">
+                <svg class="icon" aria-hidden="true"><use href="#i-moon" /></svg>
+              </button>
+            </div>
+
+            <a class="btn btn-brand header-cta" href="mailto:ayushrepos@outlook.com">
+              <svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg>
+              <span>Get in Touch</span>
+            </a>
+
+            <button
+              class="menu-toggle"
+              id="menu-toggle"
+              type="button"
+              aria-label="Open menu"
+              aria-expanded="false"
+              aria-controls="mobile-menu"
+            >
+              <svg class="icon menu-icon" aria-hidden="true"><use href="#i-menu" /></svg>
+              <svg class="icon close-icon" aria-hidden="true"><use href="#i-close" /></svg>
+            </button>
+          </div>
+        </div>
+      </header>
+
+      <main id="main">
+        <article class="section case-study">
+          <div class="wrap">
+            <nav class="case-breadcrumb" aria-label="Breadcrumb">
+              <a href="/">Home</a>
+              <span aria-hidden="true">/</span>
+              <a href="/#work">Projects</a>
+              <span aria-hidden="true">/</span>
+              <span aria-current="page">ChatRepos</span>
+            </nav>
+
+            <header class="case-hero reveal">
+              <p class="eyebrow">Case study — 01</p>
+              <h1>ChatRepos: anonymous chat without the sign-up wall.</h1>
+              <p class="case-lede">
+                A full-stack chat app that pairs strangers one-to-one and hosts code-based group
+                rooms. Built by Ayush Patil with React, Cloudflare Pages Functions and Turso.
+              </p>
+              <div class="case-actions">
+                <a class="btn btn-brand" href="https://chatrepos.pages.dev/" target="_blank" rel="noopener noreferrer">
+                  Visit live site
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-out" /></svg>
+                </a>
+                <a class="btn btn-ghost" href="https://github.com/ayushrepos/chatrepos" target="_blank" rel="noopener noreferrer">
+                  View source
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-out" /></svg>
+                </a>
+              </div>
+            </header>
+
+            <figure class="case-hero-media reveal">
+              <img
+                src="/assets/chatrepos/home.webp"
+                alt="ChatRepos home screen with options to start a random one-to-one chat, create a group room or join with a room code."
+                width="1200"
+                height="750"
+                fetchpriority="high"
+                decoding="async"
+              />
+              <figcaption>ChatRepos home — choose a random chat, create a group room or join with a code.</figcaption>
+            </figure>
+
+            <div class="case-layout">
+              <div class="case-body">
+                <section aria-labelledby="overview-title">
+                  <h2 id="overview-title">Overview</h2>
+                  <p>
+                    ChatRepos is a browser-based anonymous chat app. Visitors can start a random
+                    one-to-one conversation or create a group room and share its code. There are no
+                    accounts and no profiles, and messages are cleaned up when a chat closes.
+                  </p>
+                  <p>
+                    The project explores real-time pairing, room lifecycle and a lightweight
+                    serverless data layer — while keeping the first message only a click away.
+                  </p>
+                </section>
+
+                <section aria-labelledby="problem-title">
+                  <h2 id="problem-title">The problem</h2>
+                  <p>
+                    Most chat products ask for a sign-up before the first message. ChatRepos flips
+                    that: open the site, pick a mode, start talking. The challenge was keeping the
+                    experience instant while still handling pairing, room codes, message cleanup and
+                    sensible limits.
+                  </p>
+                </section>
+
+                <section aria-labelledby="built-title">
+                  <h2 id="built-title">What I built</h2>
+                  <ul>
+                    <li><b>Random one-to-one pairing</b> — match two visitors and open a private room.</li>
+                    <li><b>Code-based group rooms</b> — create a room, share a short code and chat with up to ten people.</li>
+                    <li><b>No-account sessions</b> — a low-friction identity layer with no profiles to fill in.</li>
+                    <li><b>Automatic cleanup</b> — transient rooms and messages are removed when a chat closes.</li>
+                    <li><b>Responsive interface</b> — usable on phones and desktops, with clear room states.</li>
+                  </ul>
+                </section>
+
+                <section aria-labelledby="how-title">
+                  <h2 id="how-title">How it works</h2>
+                  <p>
+                    The UI is a React and Vite app deployed on Cloudflare Pages. Cloudflare Pages
+                    Functions handle matching, room creation and joining, and message delivery.
+                    Turso (libSQL) stores the room and message data, while anonymous sessions keep
+                    the experience account-free.
+                  </p>
+                </section>
+
+                <section aria-labelledby="learned-title">
+                  <h2 id="learned-title">What I learned</h2>
+                  <p>
+                    Designing for anonymous users means designing for zero trust: validate every
+                    room code, cap room sizes, clean up transient data and keep the interface
+                    understandable without profiles or history. It also sharpened my approach to
+                    serverless APIs and relational data in libSQL.
+                  </p>
+                </section>
+              </div>
+
+              <aside class="case-side">
+                <div class="panel case-facts reveal">
+                  <h2>Project facts</h2>
+                  <dl>
+                    <div>
+                      <dt>Role</dt>
+                      <dd>Design &amp; full-stack development</dd>
+                    </div>
+                    <div>
+                      <dt>Year</dt>
+                      <dd>2026</dd>
+                    </div>
+                    <div>
+                      <dt>Stack</dt>
+                      <dd>React JS · Node.js · Cloudflare · Turso</dd>
+                    </div>
+                    <div>
+                      <dt>Live</dt>
+                      <dd><a href="https://chatrepos.pages.dev/" target="_blank" rel="noopener noreferrer">chatrepos.pages.dev</a></dd>
+                    </div>
+                    <div>
+                      <dt>Source</dt>
+                      <dd><a href="https://github.com/ayushrepos/chatrepos" target="_blank" rel="noopener noreferrer">github.com/ayushrepos/chatrepos</a></dd>
+                    </div>
+                  </dl>
+                </div>
+
+                <div class="panel case-stack reveal" style="--delay: 60ms">
+                  <h2>Stack</h2>
+                  <ul class="tag-row">
+                    <li class="tag">React JS</li>
+                    <li class="tag">Node.js</li>
+                    <li class="tag">Cloudflare</li>
+                    <li class="tag">Turso</li>
+                  </ul>
+                </div>
+              </aside>
+            </div>
+
+            <section class="case-gallery-section" aria-labelledby="gallery-title">
+              <h2 id="gallery-title">Screens</h2>
+              <div class="case-gallery">
+                <figure class="reveal">
+                  <img
+                    src="/assets/chatrepos/group-room.webp"
+                    alt="A ChatRepos group room showing the room name, its shareable code and member count."
+                    width="1200"
+                    height="750"
+                    decoding="async"
+                  />
+                  <figcaption>A group room with its shareable code and member count.</figcaption>
+                </figure>
+                <figure class="reveal" style="--delay: 60ms">
+                  <img
+                    src="/assets/chatrepos/matching.webp"
+                    alt="ChatRepos matching screen while it looks for someone to pair you with."
+                    width="1200"
+                    height="750"
+                    decoding="async"
+                  />
+                  <figcaption>The matching screen while ChatRepos looks for a partner.</figcaption>
+                </figure>
+              </div>
+            </section>
+
+            <section class="panel case-cta reveal" aria-labelledby="cta-title">
+              <h2 id="cta-title">Try ChatRepos</h2>
+              <p>
+                Open the app, start a random chat or create a group room. No account needed.
+              </p>
+              <div class="case-cta-actions">
+                <a class="btn btn-brand" href="https://chatrepos.pages.dev/" target="_blank" rel="noopener noreferrer">
+                  Visit live site
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-out" /></svg>
+                </a>
+                <a class="btn btn-ghost" href="/#work">
+                  Back to projects
+                  <svg class="icon" aria-hidden="true"><use href="#i-arrow-right" /></svg>
+                </a>
+              </div>
+            </section>
+          </div>
+        </article>
+      </main>
+
+      <footer class="site-footer">
+        <div class="wrap footer-inner">
+          <p>
+            © <span class="year">2026</span> Ayush Patil <b>@ayushrepos</b> · Mumbai, India
+          </p>
+          <nav class="footer-links" aria-label="Footer">
+            <a href="https://www.instagram.com/ayushrepos/" target="_blank" rel="noopener noreferrer">Instagram <svg class="icon" aria-hidden="true"><use href="#i-arrow-out" /></svg></a>
+            <a href="https://github.com/ayushrepos" target="_blank" rel="noopener noreferrer">GitHub <svg class="icon" aria-hidden="true"><use href="#i-arrow-out" /></svg></a>
+            <a href="https://www.linkedin.com/in/ayushrepos" target="_blank" rel="noopener noreferrer">LinkedIn <svg class="icon" aria-hidden="true"><use href="#i-arrow-out" /></svg></a>
+            <a href="https://x.com/ayushrepos" target="_blank" rel="noopener noreferrer">X <svg class="icon" aria-hidden="true"><use href="#i-arrow-out" /></svg></a>
+            <a href="https://www.youtube.com/@ayushrepos" target="_blank" rel="noopener noreferrer">YouTube <svg class="icon" aria-hidden="true"><use href="#i-arrow-out" /></svg></a>
+            <a href="https://www.pinterest.com/ayushrepos/" target="_blank" rel="noopener noreferrer">Pinterest <svg class="icon" aria-hidden="true"><use href="#i-arrow-out" /></svg></a>
+            <button type="button" data-copy="ayushrepos" aria-label="Copy Discord username ayushrepos">Discord <svg class="icon" aria-hidden="true"><use href="#i-arrow-out" /></svg></button>
+          </nav>
+        </div>
+      </footer>
+
+      <button class="back-to-top" id="back-to-top" type="button" aria-label="Back to top">
+        <svg viewBox="0 0 56 56" aria-hidden="true">
+          <circle cx="28" cy="28" r="26" class="progress-track" />
+          <circle cx="28" cy="28" r="26" class="progress-value" id="progress-circle" />
+        </svg>
+        <svg class="icon" aria-hidden="true"><use href="#i-north" /></svg>
+      </button>
+    </div>
+
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <button class="mobile-scrim" type="button" aria-label="Close menu" tabindex="-1"></button>
+      <div class="mobile-sheet" role="dialog" aria-modal="true" aria-label="Menu">
+        <div class="sheet-handle" aria-hidden="true"></div>
+        <nav class="mobile-nav" aria-label="Mobile">
+          <a href="/#work"><svg class="icon" aria-hidden="true"><use href="#i-code-blocks" /></svg>Work</a>
+          <a href="/#about"><svg class="icon" aria-hidden="true"><use href="#i-user" /></svg>About</a>
+          <a href="/#services"><svg class="icon" aria-hidden="true"><use href="#i-briefcase" /></svg>Services</a>
+          <a href="/#stack"><svg class="icon" aria-hidden="true"><use href="#i-layers" /></svg>Stack</a>
+          <a href="/#faq"><svg class="icon" aria-hidden="true"><use href="#i-info" /></svg>FAQ</a>
+          <a href="/#contact"><svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg>Contact</a>
+        </nav>
+        <div class="sheet-cta">
+          <a class="btn btn-tonal" href="mailto:ayushrepos@outlook.com">
+            <svg class="icon" aria-hidden="true"><use href="#i-mail" /></svg>
+            Get in Touch
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite">
+      <p id="toast-message"></p>
+      <button type="button" id="toast-dismiss">Dismiss</button>
+    </div>
+
+    <svg class="svg-sprite" aria-hidden="true" focusable="false">
+      <symbol id="i-sun" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="4" />
+        <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42" />
+      </symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79Z" />
+      </symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" /></symbol>
+      <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18" /></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24">
+        <rect x="3" y="5" width="18" height="14" rx="2" />
+        <path d="m3 7 9 6 9-6" />
+      </symbol>
+      <symbol id="i-arrow-out" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10" /></symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6" /></symbol>
+      <symbol id="i-north" viewBox="0 0 24 24"><path d="M12 19V5M5 12l7-7 7 7" /></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24">
+        <circle cx="12" cy="8" r="4" />
+        <path d="M4 21a8 8 0 0 1 16 0" />
+      </symbol>
+      <symbol id="i-briefcase" viewBox="0 0 24 24">
+        <rect x="3" y="7" width="18" height="13" rx="2" />
+        <path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18" />
+      </symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24">
+        <path d="m12 2 9 5-9 5-9-5 9-5Z" />
+        <path d="m3 12 9 5 9-5M3 17l9 5 9-5" />
+      </symbol>
+      <symbol id="i-info" viewBox="0 0 24 24">
+        <circle cx="12" cy="12" r="9" />
+        <path d="M12 11v5M12 8h.01" />
+      </symbol>
+      <symbol id="i-code-blocks" viewBox="0 0 24 24">
+        <path d="M10 3H5a2 2 0 0 0-2 2v5M14 3h5a2 2 0 0 1 2 2v5M3 14v5a2 2 0 0 0 2 2h5M21 14v5a2 2 0 0 1-2 2h-5" />
+      </symbol>
+    </svg>
+
+    <script src="/script.js" defer></script>
+  </body>
+</html>
