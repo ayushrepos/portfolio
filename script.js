@@ -247,10 +247,13 @@
 
     groups.forEach(function (group) {
       var tags = Array.prototype.slice.call(group.querySelectorAll(".tag"));
+      var heading = group.querySelector("h3");
+      var cardSearch = ((group.dataset.search || "") + " " + (heading ? heading.textContent : "")).toLowerCase();
+      var cardMatches = !query || cardSearch.indexOf(query) !== -1;
       var visibleTags = 0;
 
       tags.forEach(function (tag) {
-        var matches = !query || tag.textContent.toLowerCase().indexOf(query) !== -1;
+        var matches = !query || cardMatches || tag.textContent.toLowerCase().indexOf(query) !== -1;
         tag.hidden = !matches;
         if (matches) visibleTags += 1;
       });

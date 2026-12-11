@@ -1,6 +1,6 @@
 # Ayush Patil (ayushrepos)
 
-> Ayush Patil — also known as ayushrepos — is a Full Stack Java Developer and Computer Engineer based in Mumbai, India. He builds web applications with React JS, Java, Spring Boot, Node.js, REST APIs and SQL, and is open to freelance and full-time work.
+> Ayush Patil — also known as ayushrepos — is a Full Stack Java Developer and Computer Engineer based in Mumbai, India. He builds web applications across four stacks: MERN (MongoDB, Express.js, React JS, Node.js), PERN (PostgreSQL, Express.js, React JS, Node.js), MEAN (MongoDB, Express.js, Angular, Node.js), and Java full stack (Java, Spring Boot, React JS), with REST APIs and SQL or MongoDB for data. He is open to freelance and full-time work.
 
 ## Primary pages
 
