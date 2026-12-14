@@ -708,12 +708,19 @@ p {
 
 .hero-star {
   flex: none;
-  width: 144px;
+  width: min(320px, 100%);
   aspect-ratio: 1 / 1;
   margin: 0;
   border-radius: 18px;
   clip-path: url(#hero-star-clip);
   -webkit-clip-path: url(#hero-star-clip);
+}
+
+.hero-portrait {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
 }
 
 .hero-star-inner {
@@ -2328,6 +2335,22 @@ p {
     margin-top: 28px;
   }
 
+  .hero-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .hero-main {
+    grid-column: 1 / -1;
+  }
+
+  .hero-portrait {
+    padding: 20px;
+  }
+
+  .hero-star {
+    width: min(320px, 100%);
+  }
+
   .hero-cta h2 {
     font-size: 1.75rem;
     line-height: 1.25;
@@ -2340,10 +2363,6 @@ p {
   .avatar {
     width: 96px;
     height: 96px;
-  }
-
-  .hero-star {
-    width: 200px;
   }
 
   .globe-mark {
@@ -2429,10 +2448,27 @@ p {
 
   .hero-grid {
     grid-template-columns: 1.55fr 1fr;
+    grid-template-rows: auto 1fr;
+  }
+
+  .hero-main {
+    grid-column: 1;
+    grid-row: 1 / span 2;
+  }
+
+  .hero-portrait {
+    grid-column: 2;
+    grid-row: 1;
+    padding: 20px;
+  }
+
+  .hero-cta {
+    grid-column: 2;
+    grid-row: 2;
   }
 
   .hero-star {
-    width: 240px;
+    width: min(420px, 100%);
   }
 
   .about-grid {
