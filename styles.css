@@ -708,11 +708,11 @@ p {
 
 .hero-star {
   flex: none;
-  width: clamp(112px, 28vw, 128px);
-  aspect-ratio: 3 / 4;
+  width: 120px;
+  aspect-ratio: 1 / 1;
   margin: 0;
   padding: 4px;
-  background: linear-gradient(150deg, var(--brand-yellow), var(--brand-red) 78%);
+  background: var(--brand-red);
   border-radius: 18px;
   clip-path: url(#hero-star-clip);
   -webkit-clip-path: url(#hero-star-clip);
@@ -738,7 +738,7 @@ p {
 
 .hero-star img {
   object-fit: cover;
-  object-position: 52% 42%;
+  object-position: center;
 }
 
 .avatar-wrap {
@@ -2345,7 +2345,7 @@ p {
   }
 
   .hero-star {
-    width: 156px;
+    width: 168px;
     padding: 5px;
   }
 
@@ -2435,7 +2435,7 @@ p {
   }
 
   .hero-star {
-    width: 180px;
+    width: 200px;
   }
 
   .about-grid {
