@@ -708,7 +708,7 @@ p {
 
 .hero-star {
   flex: none;
-  width: min(280px, 100%);
+  width: min(240px, calc(100% - 52px));
   aspect-ratio: 1 / 1;
   margin: 0;
   border-radius: 18px;
@@ -720,6 +720,7 @@ p {
   display: flex;
   align-items: center;
   justify-content: center;
+  gap: 14px;
   padding: 16px;
 }
 
@@ -932,25 +933,13 @@ p {
 
 .social-rail {
   display: flex;
-  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
-  gap: 10px;
-  grid-column: 1 / -1;
-  padding: 10px 12px;
-}
-
-.social-rail-label {
-  display: none;
-  color: var(--on-surface-variant);
-  font-family: var(--font-mono);
-  font-size: 0.625rem;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
 }
 
 .social-rail-links {
   display: flex;
+  flex-direction: column;
   align-items: center;
   gap: 4px;
 }
@@ -2298,22 +2287,14 @@ p {
     display: inline-flex;
   }
 
-  .social-rail {
-    gap: 14px;
-  }
-
-  .social-rail-label {
-    display: block;
-  }
-
   .social-rail-links {
-    gap: 6px;
+    gap: 4px;
   }
 
   .social-rail-links a,
   .social-rail-links button {
-    width: 38px;
-    height: 38px;
+    width: 36px;
+    height: 36px;
   }
 
   .project-list {
@@ -2371,7 +2352,7 @@ p {
   }
 
   .hero-star {
-    width: min(280px, 100%);
+    width: min(240px, calc(100% - 52px));
   }
 
   .hero-cta h2 {
@@ -2470,56 +2451,25 @@ p {
   }
 
   .hero-grid {
-    grid-template-columns: 64px minmax(0, 1.5fr) minmax(0, 1fr);
+    grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
     grid-template-rows: auto 1fr;
     align-items: stretch;
   }
 
-  .social-rail {
-    grid-column: 1;
-    grid-row: 1 / span 2;
-    flex-direction: column;
-    flex-wrap: nowrap;
-    justify-content: center;
-    gap: 14px;
-    padding: 16px 0;
-  }
-
-  .social-rail-label {
-    writing-mode: vertical-rl;
-  }
-
-  .social-rail-links {
-    flex-direction: column;
-    gap: 8px;
-  }
-
-  .social-rail-links a,
-  .social-rail-links button {
-    width: 40px;
-    height: 40px;
-    border-radius: 12px;
-  }
-
-  .social-rail .icon {
-    width: 18px;
-    height: 18px;
-  }
-
   .hero-main {
-    grid-column: 2;
+    grid-column: 1;
     grid-row: 1 / span 2;
     padding: 28px;
   }
 
   .hero-portrait {
-    grid-column: 3;
+    grid-column: 2;
     grid-row: 1;
     padding: 16px;
   }
 
   .hero-cta {
-    grid-column: 3;
+    grid-column: 2;
     grid-row: 2;
     min-height: 220px;
     gap: 14px;
@@ -2527,7 +2477,7 @@ p {
   }
 
   .hero-star {
-    width: min(280px, 100%);
+    width: min(240px, calc(100% - 52px));
   }
 
   .hero h1 {
