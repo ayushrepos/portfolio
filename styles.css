@@ -711,8 +711,6 @@ p {
   width: 120px;
   aspect-ratio: 1 / 1;
   margin: 0;
-  padding: 4px;
-  background: var(--brand-red);
   border-radius: 18px;
   clip-path: url(#hero-star-clip);
   -webkit-clip-path: url(#hero-star-clip);
@@ -2346,7 +2344,6 @@ p {
 
   .hero-star {
     width: 168px;
-    padding: 5px;
   }
 
   .globe-mark {
