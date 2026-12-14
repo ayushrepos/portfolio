@@ -97,7 +97,10 @@
             "familyName": "Patil",
             "url": "https://ayushrepos.pages.dev/",
             "mainEntityOfPage": { "@id": "https://ayushrepos.pages.dev/#profile" },
-            "image": "https://ayushrepos.pages.dev/assets/og.png",
+            "image": [
+              "https://ayushrepos.pages.dev/assets/ayush-portrait-960.webp",
+              "https://ayushrepos.pages.dev/assets/og.png"
+            ],
             "jobTitle": "Full Stack Java Developer",
             "description": "Ayush Patil (ayushrepos) is a Full Stack Java Developer and Computer Engineer based in Mumbai, India, building MERN, PERN, MEAN and Java full stack solutions with React JS, Spring Boot, REST APIs and SQL.",
             "email": "ayushrepos@outlook.com",
@@ -205,7 +208,14 @@
             "isPartOf": { "@id": "https://ayushrepos.pages.dev/#website" },
             "about": { "@id": "https://ayushrepos.pages.dev/#person" },
             "mainEntity": { "@id": "https://ayushrepos.pages.dev/#person" },
-            "dateModified": "2026-12-12",
+            "primaryImageOfPage": {
+              "@type": "ImageObject",
+              "url": "https://ayushrepos.pages.dev/assets/ayush-portrait-960.webp",
+              "width": 960,
+              "height": 1275,
+              "caption": "Ayush Patil seated on a wooden bench outdoors"
+            },
+            "dateModified": "2026-12-14",
             "inLanguage": "en-IN"
           },
           {
@@ -439,24 +449,46 @@
         <section class="hero wrap" aria-labelledby="hero-title">
           <div class="hero-grid">
             <div class="panel hero-main reveal">
-              <span class="tooltip-wrap">
-                <span class="avatar-wrap">
-                  <picture>
-                    <source srcset="assets/logo.webp" type="image/webp" />
-                    <img
-                      class="avatar"
-                      src="assets/logo.png"
-                      alt="Ayush Patil's crowned chicken logo"
-                      width="192"
-                      height="192"
-                      fetchpriority="high"
-                      decoding="async"
-                    />
-                  </picture>
-                  <span class="status-dot" aria-hidden="true"></span>
+              <div class="hero-head">
+                <span class="tooltip-wrap">
+                  <span class="avatar-wrap">
+                    <picture>
+                      <source srcset="assets/logo.webp" type="image/webp" />
+                      <img
+                        class="avatar"
+                        src="assets/logo.png"
+                        alt="Ayush Patil's crowned chicken logo"
+                        width="192"
+                        height="192"
+                        fetchpriority="high"
+                        decoding="async"
+                      />
+                    </picture>
+                    <span class="status-dot" aria-hidden="true"></span>
+                  </span>
+                  <span class="tooltip" role="tooltip">Open to work</span>
                 </span>
-                <span class="tooltip" role="tooltip">Open to work</span>
-              </span>
+
+                <figure class="hero-star">
+                  <span class="hero-star-inner">
+                    <picture>
+                      <source
+                        srcset="assets/ayush-portrait-480.webp 480w, assets/ayush-portrait-960.webp 960w"
+                        sizes="(min-width: 1024px) 180px, (min-width: 768px) 156px, 120px"
+                        type="image/webp"
+                      />
+                      <img
+                        src="assets/ayush-portrait.jpg"
+                        alt="Ayush Patil seated on a wooden bench outdoors"
+                        width="480"
+                        height="637"
+                        fetchpriority="high"
+                        decoding="async"
+                      />
+                    </picture>
+                  </span>
+                </figure>
+              </div>
 
               <h1 id="hero-title">
                 Ayush Patil is a Full Stack Java Developer
@@ -1292,6 +1324,11 @@
     </div>
 
     <svg class="svg-sprite" aria-hidden="true" focusable="false">
+      <defs>
+        <clipPath id="hero-star-clip" clipPathUnits="objectBoundingBox">
+          <path d="M0.4558 0.0632Q0.5 0 0.5442 0.0632L0.6015 0.145Q0.6301 0.1859 0.6793 0.1772L0.7776 0.1599Q0.8536 0.1464 0.8401 0.2224L0.8228 0.3207Q0.8141 0.3699 0.855 0.3985L0.9368 0.4558Q1 0.5 0.9368 0.5442L0.855 0.6015Q0.8141 0.6301 0.8228 0.6793L0.8401 0.7776Q0.8536 0.8536 0.7776 0.8401L0.6793 0.8228Q0.6301 0.8141 0.6015 0.855L0.5442 0.9368Q0.5 1 0.4558 0.9368L0.3985 0.855Q0.3699 0.8141 0.3207 0.8228L0.2224 0.8401Q0.1464 0.8536 0.1599 0.7776L0.1772 0.6793Q0.1859 0.6301 0.145 0.6015L0.0632 0.5442Q0 0.5 0.0632 0.4558L0.145 0.3985Q0.1859 0.3699 0.1772 0.3207L0.1599 0.2224Q0.1464 0.1464 0.2224 0.1599L0.3207 0.1772Q0.3699 0.1859 0.3985 0.145Z" />
+        </clipPath>
+      </defs>
       <symbol id="i-sun" viewBox="0 0 24 24">
         <circle cx="12" cy="12" r="4" />
         <path d="M12 2v2M12 20v2M4.93 4.93l1.42 1.42M17.65 17.65l1.42 1.42M2 12h2M20 12h2M4.93 19.07l1.42-1.42M17.65 6.35l1.42-1.42" />
