@@ -708,7 +708,7 @@ p {
 
 .hero-star {
   flex: none;
-  width: 120px;
+  width: 144px;
   aspect-ratio: 1 / 1;
   margin: 0;
   border-radius: 18px;
@@ -2343,7 +2343,7 @@ p {
   }
 
   .hero-star {
-    width: 168px;
+    width: 200px;
   }
 
   .globe-mark {
@@ -2432,7 +2432,7 @@ p {
   }
 
   .hero-star {
-    width: 200px;
+    width: 240px;
   }
 
   .about-grid {
